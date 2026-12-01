@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#111827" />
+    <title>Mes tâches</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header>
+        <div>
+          <p class="eyebrow">Aujourd’hui</p>
+          <h1>Mes tâches</h1>
+        </div>
+        <button id="theme-toggle" class="icon-button" type="button" aria-label="Changer de thème">◐</button>
+      </header>
+
+      <form id="todo-form" autocomplete="off">
+        <input id="todo-input" type="text" maxlength="120" placeholder="Ajouter une tâche…" aria-label="Nouvelle tâche" />
+        <button type="submit">Ajouter</button>
+      </form>
+
+      <section class="progress-card" aria-label="Progression">
+        <div class="progress-info">
+          <span id="progress-label">0 tâche terminée</span>
+          <strong id="progress-percent">0%</strong>
+        </div>
+        <div class="progress-track"><div id="progress-bar"></div></div>
+      </section>
+
+      <nav class="filters" aria-label="Filtres">
+        <button class="active" type="button" data-filter="all">Toutes</button>
+        <button type="button" data-filter="active">À faire</button>
+        <button type="button" data-filter="done">Terminées</button>
+      </nav>
+
+      <ul id="todo-list" aria-live="polite"></ul>
+
+      <footer>
+        <span id="todo-count">0 tâche</span>
+        <button id="clear-completed" type="button">Effacer les terminées</button>
+      </footer>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
